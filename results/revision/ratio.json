@@ -1,0 +1,16 @@
+{
+  "draws": 10000,
+  "continuous_ratio_min": 2.00009068388488,
+  "continuous_ratio_median": 2.354801535471973,
+  "realized_draws_with_ndag_ge_1": 9957,
+  "realized_ratio_min": 1.0,
+  "realized_ratio_median": 2.2,
+  "share_realized_ge_2": 0.8481470322386261,
+  "share_realized_in_1_2": 0.11409058953500051,
+  "share_realized_eq_1": 0.037762378226373405,
+  "share_no_overoffloading_all": 0.0376,
+  "operator_check": {
+    "sets": 200,
+    "operator_selects_n_dagger": 200
+  }
+}

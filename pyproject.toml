@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "causal-edge"
+version = "1.1.0"
+description = "Aligning autonomous edge offloading via multi-agent causal influence diagrams: code and data"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Alessandro Buratto", email = "alessandro.buratto@unifi.it" }]
+dependencies = ["numpy>=1.23"]
+
+[project.optional-dependencies]
+deep = ["torch>=1.13"]
+pycid = [
+  "pycid @ git+https://github.com/burattoale/pycid",
+  "pgmpy>=1.1",
+  "pygambit>=16.3",
+  "networkx>=3",
+  "matplotlib>=3.6",
+]
+test = ["pytest>=7.0"]
+
+[tool.setuptools]
+packages = ["causal_edge"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

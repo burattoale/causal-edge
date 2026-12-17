@@ -1,0 +1,29 @@
+# ===========================================================================
+#  Causal Edge -- complete conda environment (results + PyCID cross-check).
+#
+#      conda env create -f environment.yml
+#      conda activate causaledge
+#      python scripts/verify_env.py
+#      python run_all.py                   # validation + results + figure data
+#      python scripts/run_pycid.py         # MACIDs, NE, SPE, do-calculus
+#
+#  PyCID comes from the fork github.com/burattoale/pycid, which supports
+#  current Python, pgmpy (>= 1.1), pygambit (>= 16.3, binary wheels) and
+#  NumPy 2, so nothing is compiled and nothing is pinned. Tested on
+#  Python 3.13 (see requirements.txt for the exact versions).
+# ===========================================================================
+name: causaledge
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.10,<3.14
+  - numpy>=1.23
+  - networkx>=3
+  - matplotlib-base>=3.6
+  - pytorch>=1.13
+  - pytest>=7.0
+  - pip
+  - pip:
+      - pgmpy>=1.1
+      - pygambit>=16.3
+      - "pycid @ git+https://github.com/burattoale/pycid"

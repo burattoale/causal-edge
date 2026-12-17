@@ -1,0 +1,5 @@
+arm,target,settled_mean,settled_sd,converged_seeds,episodes_to_target,requires
+independent,5,4.29,0.03,5,225,own utility only
+independent_priced,3,3.06,0.02,5,280,own utility only
+difference,3,2.17,0.03,5,204,global welfare + counterfactual simulator
+team,3,3.00,0.00,5,505,global welfare

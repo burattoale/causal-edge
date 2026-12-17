@@ -1,0 +1,28 @@
+# ===========================================================================
+#  Causal Edge -- full environment: results + PyCID cross-check.
+#
+#      python3 -m venv .venv && source .venv/bin/activate     # Python 3.10-3.13
+#      pip install -r requirements.txt
+#      python scripts/verify_env.py
+#      python run_all.py
+#      python scripts/run_pycid.py
+#
+#  PyCID is installed from the maintained fork github.com/burattoale/pycid,
+#  which ports upstream PyCID 0.8.2 to pgmpy >= 1.1, pygambit >= 16.3, NumPy 2
+#  and NetworkX 3, so no pins, compiler or Python 3.10 interpreter are needed
+#  any more. Tested versions (Python 3.13.18):
+#      numpy 2.5.5, torch 2.15.0, pgmpy 1.1.2, pygambit 16.7.0,
+#      networkx 3.7, matplotlib 3.11.2, pytest 9.2.0
+# ===========================================================================
+
+numpy>=1.23
+torch>=1.13
+pytest>=7.0
+
+# Causal influence diagrams (cross-check of the diagrams, equilibria and
+# interventions of Sec. 4; never imported by run_all.py).
+pycid @ git+https://github.com/burattoale/pycid
+pgmpy>=1.1
+pygambit>=16.3
+networkx>=3
+matplotlib>=3.6

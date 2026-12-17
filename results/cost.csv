@@ -1,0 +1,6 @@
+N,closed_form_us,difference_episodes,difference_interactions,team_episodes,team_interactions
+5,13.4,200,1000,200,1000
+10,23.9,200,2000,849,8487
+20,40.2,204,4073,511,10227
+50,95.4,294,14700,807,40333
+100,181.1,477,47733,1331,133067

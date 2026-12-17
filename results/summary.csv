@@ -1,0 +1,16 @@
+quantity,value
+N,20
+A,1.05
+mu,0.2
+theta_prime,0.1
+n_star (selfish NE),5
+n_dagger (social optimum),3
+n_dagger_c (continuous),2.5833
+over_offloading (n*-n_dagger),2
+p_star (optimal price),0.45
+p_star closed-form,0.533333
+efficiency baseline,0.128205
+efficiency priced,1.0
+loss baseline (integer),1.7
+loss exact (continuous),1.752083
+loss identity (mu+theta')(n*-n_dagger_c)^2,1.752083

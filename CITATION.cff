@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article."
+title: "Causal Edge: code and data for 'Aligning Autonomous Edge Offloading via Multi-Agent Causal Influence Diagrams'"
+version: 1.1.0
+authors:
+  - family-names: Buratto
+    given-names: Alessandro
+    affiliation: "Department of Information Engineering, University of Florence"

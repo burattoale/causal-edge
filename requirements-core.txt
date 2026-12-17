@@ -1,0 +1,21 @@
+# ===========================================================================
+#  Causal Edge -- core requirements: everything `python run_all.py` needs.
+#
+#      python3 -m venv .venv && source .venv/bin/activate     # Python >= 3.10
+#      pip install -r requirements-core.txt
+#      python run_all.py
+#
+#  The package imports NumPy at run time, plus PyTorch for the DQN learners.
+#  The PyCID cross-check (scripts/run_pycid.py) needs the extra packages listed
+#  in requirements.txt. Tested with Python 3.13, NumPy 2.5 and PyTorch 2.15.
+# ===========================================================================
+
+numpy>=1.23
+
+# Deep multi-agent RL baseline (Sec. 5.3). Without it `run_all.py` stops and
+# says so; `--allow-numpy-fallback` replaces the DQN by the policy-gradient
+# learners, which the manuscript does not describe.
+torch>=1.13
+
+# Tests.
+pytest>=7.0
